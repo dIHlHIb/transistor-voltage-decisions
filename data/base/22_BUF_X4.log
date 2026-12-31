@@ -1,0 +1,16 @@
+{
+  "tag": "22_BUF_X4",
+  "start": "2026-12-31T08:08:14+00:00",
+  "nodes": 2,
+  "mos": 4,
+  "binding": [
+    "8efe4febbc9eca37f7ddb1ca3e08cec6fa4033e16c8e0b0803ca5e857f48c42a",
+    "b401ec32b0fefa688070d8ef3ebcd6989dda010a71b89fd87583d71c71b3fba7"
+  ],
+  "seconds": 0.1311,
+  "cpu_s": 0.112172,
+  "footprint_MiB": 13.188,
+  "maxrss_MiB": 24.25,
+  "verdict": "PROVED",
+  "detail": "probe 0 14.1985 mV spare at 40 ps"
+}

@@ -1,0 +1,16 @@
+{
+  "tag": "07_NOR3",
+  "start": "2026-12-31T08:07:51+00:00",
+  "nodes": 3,
+  "mos": 6,
+  "binding": [
+    "cf135074304200b4a7d8697eeef2c6cec433f5dab6e6640f137d8fc7c22a3999",
+    "132936ddf80fa02fc5060a09ad601f09969571efa24d2bedbd4f56d4af60ce42"
+  ],
+  "seconds": 0.503299,
+  "cpu_s": 0.303923,
+  "footprint_MiB": 13.157,
+  "maxrss_MiB": 24.234,
+  "verdict": "UNDECIDED",
+  "detail": "slab from 0 ps: x1 at 0 ps: iteration limit, face 2 slack -1.8445e+10 uV"
+}

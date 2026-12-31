@@ -1,0 +1,99 @@
+{
+  "tag": "05_NAND4",
+  "start": "2026-12-31T08:29:23+00:00",
+  "binding": [
+    "ba010a338782491c65c98e453a81951626343bed43a7a2365210143aada90ed4",
+    "3a779dae880fedab22fd1cbf94ae22a890fd31c61a22ed88fc943818ece8f193"
+  ],
+  "mos": 8,
+  "nodes": 4,
+  "paths": [
+    {
+      "branches": "",
+      "last": "candidate short by 838.75 mV at 78"
+    },
+    {
+      "branches": "0",
+      "last": "candidate short by 804.65 mV at 78"
+    },
+    {
+      "branches": "00",
+      "last": "candidate short by 642.28 mV at 78"
+    },
+    {
+      "branches": "000",
+      "last": "candidate short by 603.47 mV at 78"
+    },
+    {
+      "branches": "0000",
+      "last": "candidate short by 485.57 mV at 78"
+    },
+    {
+      "branches": "00000",
+      "last": "candidate short by 461.19 mV at 78"
+    },
+    {
+      "branches": "000000",
+      "last": "candidate short by 327.55 mV at 78"
+    },
+    {
+      "branches": "0000000",
+      "last": "candidate short by 216.26 mV at 78"
+    },
+    {
+      "branches": "00000000",
+      "last": "candidate short by 192.66 mV at 78"
+    },
+    {
+      "branches": "000000000",
+      "last": "candidate short by 139.46 mV at 78"
+    },
+    {
+      "branches": "0000000000",
+      "last": "candidate short by 130.91 mV at 78"
+    },
+    {
+      "branches": "00000000000",
+      "last": "candidate short by 102.26 mV at 78"
+    },
+    {
+      "branches": "000000000000",
+      "last": "candidate short by 73.76 mV at 78"
+    },
+    {
+      "branches": "0000000000000",
+      "last": "candidate short by 66.162 mV at 78"
+    },
+    {
+      "branches": "00000000000000",
+      "last": "candidate short by 48.657 mV at 78"
+    },
+    {
+      "branches": "000000000000000",
+      "last": "candidate short by 45.639 mV at 78"
+    }
+  ],
+  "order": [
+    "m8",
+    "T",
+    "m10",
+    "@v",
+    "m12",
+    "m8",
+    "T",
+    "m10",
+    "@v",
+    "m12",
+    "m8",
+    "T",
+    "m10",
+    "@v",
+    "m12"
+  ],
+  "seconds": 2.987538,
+  "cpu_s": 2.956459,
+  "footprint_MiB": 13.422,
+  "maxrss_MiB": 24.516,
+  "detail": "candidate short by 45.639 mV at 78",
+  "verdict": "UNDECIDED"
+}

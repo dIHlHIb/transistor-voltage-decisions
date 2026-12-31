@@ -1,0 +1,16 @@
+{
+  "tag": "02_INV_X4",
+  "start": "2026-12-31T08:07:45+00:00",
+  "nodes": 2,
+  "mos": 2,
+  "binding": [
+    "6f3787ab54c1553a098768e1a80e7c639b5ae89d45cc6c477dc3a1e45c22c08f",
+    "4f464770cc2c157eb083f29fbb04e9669efcf8235970f2f20005bac2c56f888d"
+  ],
+  "seconds": 1.553611,
+  "cpu_s": 1.416306,
+  "footprint_MiB": 12.891,
+  "maxrss_MiB": 23.953,
+  "verdict": "UNDECIDED",
+  "detail": "slab from 3 ps: z at 3 ps: iteration limit, face 3 slack 0.23998 uV"
+}

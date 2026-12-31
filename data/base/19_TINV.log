@@ -1,0 +1,16 @@
+{
+  "tag": "19_TINV",
+  "start": "2026-12-31T08:08:11+00:00",
+  "nodes": 3,
+  "mos": 4,
+  "binding": [
+    "8f70ea86ce692eadc5acb25904e8aef231798d2db6ce5ee98c9cd8dc401a4142",
+    "63fe1eef84bbe4f14f7334597ce81224ae667f64de021124032151d566764fa2"
+  ],
+  "seconds": 0.514878,
+  "cpu_s": 0.490458,
+  "footprint_MiB": 12.891,
+  "maxrss_MiB": 23.953,
+  "verdict": "UNDECIDED",
+  "detail": "slab from 8 ps: n0 at 8 ps: iteration limit, face 1 slack -2.0115e+10 uV"
+}

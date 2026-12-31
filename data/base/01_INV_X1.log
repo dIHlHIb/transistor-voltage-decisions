@@ -1,0 +1,16 @@
+{
+  "tag": "01_INV_X1",
+  "start": "2026-12-31T08:07:41+00:00",
+  "nodes": 2,
+  "mos": 2,
+  "binding": [
+    "fe1f02d1609dc18eb41f6c0cd8d5c6189e775f4e586dc2db58cb1108422f3423",
+    "ac3d9530ad62d6830b5257cc94ec32568eadac0e9f5456a672bc277b29f7cfb8"
+  ],
+  "seconds": 0.942142,
+  "cpu_s": 0.784067,
+  "footprint_MiB": 13.079,
+  "maxrss_MiB": 24.141,
+  "verdict": "REFUTED",
+  "detail": "probe 0 4.269 mV spare at 90 ps"
+}

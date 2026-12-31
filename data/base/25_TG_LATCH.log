@@ -1,0 +1,16 @@
+{
+  "tag": "25_TG_LATCH",
+  "start": "2026-12-31T08:08:15+00:00",
+  "nodes": 3,
+  "mos": 8,
+  "binding": [
+    "3d71138ba279a08a23fd3c17627427d447cec61b36a4b8a1865802049d906503",
+    "7c3c698251b9b75ae6ac7eb2880161c7f733bec8d62c323c2415dc5fd5ea2ab7"
+  ],
+  "seconds": 0.795548,
+  "cpu_s": 0.62019,
+  "footprint_MiB": 13.047,
+  "maxrss_MiB": 24.109,
+  "verdict": "PROVED",
+  "detail": "probe 0 92.0173 mV spare at 100 ps"
+}

@@ -1,0 +1,22 @@
+{
+  "tag": "08_NOR4",
+  "utc": "2026-12-31T09:12:23+00:00",
+  "mesh": 8,
+  "proposal": {
+    "seconds": 0.924727,
+    "cpu_s": 0.924302,
+    "footprint_MiB": 21.719,
+    "maxrss_MiB": 32.781
+  },
+  "check": {
+    "seconds": 4.509867,
+    "cpu_s": 4.430259,
+    "footprint_MiB": 22.313,
+    "maxrss_MiB": 33.375
+  },
+  "verdict": "PROVED",
+  "slack_V": "32516981/601000000",
+  "at_ps": "88",
+  "comparisons": 21725,
+  "bytes": 166418
+}

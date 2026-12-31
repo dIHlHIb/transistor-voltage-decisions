@@ -1,0 +1,16 @@
+{
+  "tag": "10_OAI21",
+  "start": "2026-12-31T08:07:53+00:00",
+  "nodes": 3,
+  "mos": 6,
+  "binding": [
+    "5a5e250dc0e4b51c4361c4ce0bbe6fa9d2bfda01844d58e769fd57a2e9692f08",
+    "732d58c7bceaf977564cd2771d0c084a35df8ab124f5f8e406c57444434871eb"
+  ],
+  "seconds": 0.954259,
+  "cpu_s": 0.602844,
+  "footprint_MiB": 13.063,
+  "maxrss_MiB": 24.141,
+  "verdict": "UNDECIDED",
+  "detail": "slab from 9 ps: x00 at 9 ps: iteration limit, face 0 slack -1.8762e+10 uV"
+}

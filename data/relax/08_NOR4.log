@@ -1,0 +1,63 @@
+{
+  "tag": "08_NOR4",
+  "start": "2026-12-31T08:22:50+00:00",
+  "binding": [
+    "8f6cd11beb13bd279c748649cb3d23da405f822c56d6532c5b2a8007c4b26a2b",
+    "5328b9e97b04e5d83c163b82f64b37264428884aac9125de372cb6fd140fd86e"
+  ],
+  "nodes": 4,
+  "mos": 8,
+  "trials": [
+    [
+      "universal",
+      1,
+      "large level at 0"
+    ],
+    [
+      "universal",
+      2,
+      "candidate short by 716.67 mV at 88"
+    ],
+    [
+      "universal",
+      4,
+      "candidate short by 690.02 mV at 88"
+    ],
+    [
+      "universal",
+      8,
+      "candidate short by 672.07 mV at 88"
+    ],
+    [
+      "universal",
+      16,
+      "candidate short by 664.16 mV at 88"
+    ],
+    [
+      "stress-0",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-1",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-2",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-3",
+      8,
+      "point did not cross in enclosure"
+    ]
+  ],
+  "seconds": 0.834859,
+  "cpu_s": 0.824197,
+  "footprint_MiB": 13.641,
+  "maxrss_MiB": 24.75,
+  "verdict": "UNDECIDED",
+  "detail": "candidate short by 664.16 mV at 88"
+}

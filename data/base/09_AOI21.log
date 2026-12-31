@@ -1,0 +1,16 @@
+{
+  "tag": "09_AOI21",
+  "start": "2026-12-31T08:07:52+00:00",
+  "nodes": 3,
+  "mos": 6,
+  "binding": [
+    "42883522c47729c77ee81ff83029135cf71721c502e8f9737e00400bcc29bfd6",
+    "131d0872d427d6d0e460e7b78a5ab93c86a23c3e1498f1715bc652da8781c38d"
+  ],
+  "seconds": 0.790066,
+  "cpu_s": 0.63622,
+  "footprint_MiB": 13.032,
+  "maxrss_MiB": 24.109,
+  "verdict": "UNDECIDED",
+  "detail": "slab from 8 ps: y at 8 ps: iteration limit, face 3 slack -6.4205e+10 uV"
+}

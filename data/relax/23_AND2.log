@@ -1,0 +1,63 @@
+{
+  "tag": "23_AND2",
+  "start": "2026-12-31T08:22:56+00:00",
+  "binding": [
+    "91f2cd886dc8e41dfad0e86452056ea63f41ae484e87a124a5704861b92cb60f",
+    "4a970c6e7d7825247854cef113061da7a3e721896d3d249a37d6638dc45cbc94"
+  ],
+  "nodes": 3,
+  "mos": 6,
+  "trials": [
+    [
+      "universal",
+      1,
+      "candidate short by 296.16 mV at 57"
+    ],
+    [
+      "universal",
+      2,
+      "candidate short by 206.19 mV at 57"
+    ],
+    [
+      "universal",
+      4,
+      "candidate short by 161.97 mV at 57"
+    ],
+    [
+      "universal",
+      8,
+      "candidate short by 146.86 mV at 57"
+    ],
+    [
+      "universal",
+      16,
+      "candidate short by 153.81 mV at 57"
+    ],
+    [
+      "stress-0",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-1",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-2",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-3",
+      8,
+      "point did not cross in enclosure"
+    ]
+  ],
+  "seconds": 0.419602,
+  "cpu_s": 0.414105,
+  "footprint_MiB": 13.329,
+  "maxrss_MiB": 24.438,
+  "verdict": "UNDECIDED",
+  "detail": "candidate short by 153.81 mV at 57"
+}

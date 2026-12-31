@@ -1,0 +1,36 @@
+2026-12-31T08:33:27+00:00 ['replay.py', 'data']
+frozen 2026-12-31T08:07:41.163021+00:00 141105ae1f995f4b1c65d1c8ffa83266ab4477f3b975187829c1056ed4f111e6
+01_INV_X1 base REFUTED probe 0 4.269 mV spare at 90 ps
+02_INV_X4 retry PROVED probe 0 49.5412 mV spare at 32 ps
+02_INV_X4 relax PROVED probe 0 19.2492 mV spare at 32 ps
+03_NAND2 base REFUTED probe 0 12.026 mV spare at 90 ps
+04_NAND3 deep PROVED probe 0 0.198211 mV spare at 64 ps
+06_NOR2 base REFUTED probe 0 25.575 mV spare at 90 ps
+07_NOR3 deep PROVED probe 0 0.477265 mV spare at 68 ps
+09_AOI21 partition PROVED probe 0 8.97188 mV spare at 54 ps
+10_OAI21 partition PROVED probe 0 0.383299 mV spare at 56 ps
+11_AOI22 deep PROVED probe 0 0.237982 mV spare at 60 ps
+13_AOI211 retry PROVED probe 0 71.4766 mV spare at 45 ps
+13_AOI211 relax PROVED probe 0 179.19 mV spare at 0 ps
+14_OAI211 retry PROVED probe 0 133.528 mV spare at 58 ps
+14_OAI211 relax PROVED probe 0 134.295 mV spare at 60 ps
+15_XOR2 base REFUTED probe 0 2.866 mV spare at 48 ps
+16_XNOR2 base PROVED probe 0 154.653 mV spare at 50 ps
+17_MUX2 base REFUTED probe 0 3.335 mV spare at 90 ps
+18_MUXI2 retry PROVED probe 0 0.870072 mV spare at 55 ps
+18_MUXI2 relax PROVED probe 0 3.27007 mV spare at 55 ps
+20_TBUF focus PROVED probe 0 0.0574375 mV spare at 58 ps
+21_BUF_X2 partition PROVED probe 0 1.993 mV spare at 55 ps
+22_BUF_X4 base PROVED probe 0 14.1985 mV spare at 40 ps
+23_AND2 partition PROVED probe 0 1.20266 mV spare at 57 ps
+24_OR3 partition PROVED probe 0 10.4667 mV spare at 72 ps
+25_TG_LATCH base PROVED probe 0 92.0173 mV spare at 100 ps
+26_C2MOS_LATCH base PROVED probe 0 137.837 mV spare at 35 ps
+27_FF_MASTER retry REFUTED probe 0 212.823 mV spare at 55 ps
+27_FF_MASTER relax REFUTED probe 0 305.796 mV spare at 55 ps
+28_LEVEL_KEEPER base REFUTED probe 0 10.438 mV spare at 90 ps
+29_SRAM6T base PROVED probe 0 166.242 mV spare at 0 ps
+30_BUS_HOLD base PROVED probe 0 157.434 mV spare at 0 ps
+base {'REFUTED': 6, 'UNDECIDED': 18, 'PROVED': 6} final {'REFUTED': 7, 'PROVED': 19, 'UNDECIDED': 4}
+31 accepted, 288 mutations refused, 1522155 integer comparisons
+replay peak footprint MiB 194.532 max RSS MiB 209.328

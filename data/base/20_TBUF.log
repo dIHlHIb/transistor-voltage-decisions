@@ -1,0 +1,16 @@
+{
+  "tag": "20_TBUF",
+  "start": "2026-12-31T08:08:11+00:00",
+  "nodes": 4,
+  "mos": 6,
+  "binding": [
+    "bfe51c8ed0981aedd939345f39cdd8c84265c2dc5da28ff527452cf27889db77",
+    "54460eb83ccc027a09edfe84c09ab4edf58edd78e90cbc30ea2f43978f278b18"
+  ],
+  "seconds": 1.073496,
+  "cpu_s": 0.944808,
+  "footprint_MiB": 12.875,
+  "maxrss_MiB": 23.953,
+  "verdict": "UNDECIDED",
+  "detail": "slab from 9 ps: p0 at 9 ps: iteration limit, face 4 slack -5.6898e+10 uV"
+}

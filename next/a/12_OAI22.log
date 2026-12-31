@@ -1,0 +1,22 @@
+{
+  "tag": "12_OAI22",
+  "utc": "2026-12-31T09:12:29+00:00",
+  "mesh": 8,
+  "proposal": {
+    "seconds": 0.747782,
+    "cpu_s": 0.735655,
+    "footprint_MiB": 22.375,
+    "maxrss_MiB": 33.438
+  },
+  "check": {
+    "seconds": 3.625766,
+    "cpu_s": 3.5741,
+    "footprint_MiB": 23.032,
+    "maxrss_MiB": 34.094
+  },
+  "verdict": "PROVED",
+  "slack_V": "1444329/75875000",
+  "at_ps": "65",
+  "comparisons": 16981,
+  "bytes": 118257
+}

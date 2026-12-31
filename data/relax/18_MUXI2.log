@@ -1,0 +1,40 @@
+{
+  "tag": "18_MUXI2",
+  "start": "2026-12-31T08:22:54+00:00",
+  "binding": [
+    "168bb872f3b4dc2e9c43cf0b5be50468791d3c15ec85f06f9ba77082cb999556",
+    "963d04f173d7406bdf1b6c712e4a48fa78244246ee9e11b8d545bfcc2b225202"
+  ],
+  "nodes": 3,
+  "mos": 8,
+  "trials": [
+    [
+      "universal",
+      1,
+      "candidate short by 43.589 mV at 55"
+    ],
+    [
+      "universal",
+      2,
+      "candidate short by 14.482 mV at 55"
+    ],
+    [
+      "universal",
+      4,
+      "candidate short by 1.4539 mV at 55"
+    ],
+    [
+      "universal",
+      8,
+      "probe 0 3.27007 mV spare at 55 ps"
+    ]
+  ],
+  "method": "universal",
+  "depth": 8,
+  "seconds": 0.69783,
+  "cpu_s": 0.685752,
+  "footprint_MiB": 13.797,
+  "maxrss_MiB": 24.906,
+  "verdict": "PROVED",
+  "detail": "probe 0 3.27007 mV spare at 55 ps"
+}

@@ -1,0 +1,16 @@
+{
+  "tag": "06_NOR2",
+  "start": "2026-12-31T08:07:49+00:00",
+  "nodes": 2,
+  "mos": 4,
+  "binding": [
+    "164508a00bd37c341a627b652db138a98245c4319586233fcfac777992891569",
+    "68b16704ded609badbf6434a69fd98c862a1687f505a1cdbcf4fb550b114aec3"
+  ],
+  "seconds": 1.073382,
+  "cpu_s": 0.529833,
+  "footprint_MiB": 13.063,
+  "maxrss_MiB": 24.141,
+  "verdict": "REFUTED",
+  "detail": "probe 0 25.575 mV spare at 90 ps"
+}

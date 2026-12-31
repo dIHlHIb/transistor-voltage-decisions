@@ -1,0 +1,126 @@
+{
+  "tag": "09_AOI21",
+  "start": "2026-12-31T08:11:50+00:00",
+  "nodes": 3,
+  "mos": 6,
+  "binding": [
+    "42883522c47729c77ee81ff83029135cf71721c502e8f9737e00400bcc29bfd6",
+    "131d0872d427d6d0e460e7b78a5ab93c86a23c3e1498f1715bc652da8781c38d"
+  ],
+  "trials": [
+    {
+      "method": "corner-1",
+      "detail": "m4 at 7 ps: bulk junction to x00 may be 534 mV forward, outside every law here",
+      "ok": false,
+      "seconds": 0.055694
+    },
+    {
+      "method": "adaptive",
+      "detail": "probe 0 ['y'] at 54 ps: -88.18212 mV slack",
+      "ok": false,
+      "seconds": 1.22755
+    },
+    {
+      "method": "half",
+      "detail": "m4 at 8 ps: bulk junction to x00 may be 477 mV forward, outside every law here",
+      "ok": false,
+      "seconds": 0.086015
+    },
+    {
+      "method": "quarter",
+      "detail": "probe 0 ['y'] at 54 ps: -67.17812 mV slack",
+      "ok": false,
+      "seconds": 1.650085
+    },
+    {
+      "method": "eighth",
+      "detail": "probe 0 ['y'] at 54 ps: -55.21812 mV slack",
+      "ok": false,
+      "seconds": 2.731484
+    },
+    {
+      "method": "witness-corner",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.726402
+    },
+    {
+      "method": "witness-0",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.854371
+    },
+    {
+      "method": "witness-1",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.805234
+    },
+    {
+      "method": "witness-2",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.907472
+    },
+    {
+      "method": "witness-3",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.877532
+    },
+    {
+      "method": "witness-4",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.827759
+    },
+    {
+      "method": "witness-5",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.878907
+    },
+    {
+      "method": "witness-6",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.846229
+    },
+    {
+      "method": "witness-7",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.822525
+    },
+    {
+      "method": "witness-8",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.853304
+    },
+    {
+      "method": "witness-9",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.83439
+    },
+    {
+      "method": "witness-10",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.899425
+    },
+    {
+      "method": "witness-11",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.827025
+    }
+  ],
+  "seconds": 16.713134,
+  "cpu_s": 16.598172,
+  "footprint_MiB": 13.75,
+  "maxrss_MiB": 24.844,
+  "verdict": "UNDECIDED",
+  "detail": "probe 0 ['y'] at 54 ps: -55.21812 mV slack"
+}

@@ -1,0 +1,16 @@
+{
+  "tag": "16_XNOR2",
+  "start": "2026-12-31T08:08:06+00:00",
+  "nodes": 3,
+  "mos": 8,
+  "binding": [
+    "41059fa63d0f1128e4fe7fe586b6c44a38184d7400b16453073f6bec83c317fb",
+    "a6aac2e2050c0bce7e59308dea4e385780e9378c4182fa02af8f7d4e2a3d7290"
+  ],
+  "seconds": 0.337426,
+  "cpu_s": 0.316127,
+  "footprint_MiB": 13.125,
+  "maxrss_MiB": 24.188,
+  "verdict": "PROVED",
+  "detail": "probe 0 154.653 mV spare at 50 ps"
+}

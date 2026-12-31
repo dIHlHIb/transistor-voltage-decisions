@@ -1,0 +1,16 @@
+{
+  "tag": "29_SRAM6T",
+  "start": "2026-12-31T08:08:18+00:00",
+  "nodes": 2,
+  "mos": 6,
+  "binding": [
+    "184e8980a35e420dd83c7b4fefee5a6652665c36f91b77d7299191a0320095cd",
+    "5231f3788ea7e120228a02621f8945301def3afdd2055b72149a905c2b7f0a4a"
+  ],
+  "seconds": 0.014058,
+  "cpu_s": 0.013369,
+  "footprint_MiB": 13.141,
+  "maxrss_MiB": 24.219,
+  "verdict": "PROVED",
+  "detail": "probe 0 166.242 mV spare at 0 ps"
+}

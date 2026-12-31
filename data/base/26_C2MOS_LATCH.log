@@ -1,0 +1,16 @@
+{
+  "tag": "26_C2MOS_LATCH",
+  "start": "2026-12-31T08:08:16+00:00",
+  "nodes": 3,
+  "mos": 4,
+  "binding": [
+    "72a4f9d9658947c67083940a53838d4ba73d48337b8039e6ce70e3edb57cfa1e",
+    "8fecfc956601a1cc8533a9613b1724ec42b24e40e6894008d3c902a9b91e20ea"
+  ],
+  "seconds": 0.105795,
+  "cpu_s": 0.103721,
+  "footprint_MiB": 13.235,
+  "maxrss_MiB": 24.297,
+  "verdict": "PROVED",
+  "detail": "probe 0 137.837 mV spare at 35 ps"
+}

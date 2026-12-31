@@ -1,0 +1,63 @@
+{
+  "tag": "20_TBUF",
+  "start": "2026-12-31T08:22:55+00:00",
+  "binding": [
+    "bfe51c8ed0981aedd939345f39cdd8c84265c2dc5da28ff527452cf27889db77",
+    "54460eb83ccc027a09edfe84c09ab4edf58edd78e90cbc30ea2f43978f278b18"
+  ],
+  "nodes": 4,
+  "mos": 6,
+  "trials": [
+    [
+      "universal",
+      1,
+      "candidate short by 272.05 mV at 58"
+    ],
+    [
+      "universal",
+      2,
+      "candidate short by 209.29 mV at 58"
+    ],
+    [
+      "universal",
+      4,
+      "candidate short by 176.81 mV at 58"
+    ],
+    [
+      "universal",
+      8,
+      "candidate short by 161.62 mV at 58"
+    ],
+    [
+      "universal",
+      16,
+      "candidate short by 156.54 mV at 58"
+    ],
+    [
+      "stress-0",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-1",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-2",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-3",
+      8,
+      "point did not cross in enclosure"
+    ]
+  ],
+  "seconds": 0.540204,
+  "cpu_s": 0.530928,
+  "footprint_MiB": 13.422,
+  "maxrss_MiB": 24.531,
+  "verdict": "UNDECIDED",
+  "detail": "candidate short by 156.54 mV at 58"
+}

@@ -1,0 +1,16 @@
+{
+  "tag": "23_AND2",
+  "start": "2026-12-31T08:08:14+00:00",
+  "nodes": 3,
+  "mos": 6,
+  "binding": [
+    "91f2cd886dc8e41dfad0e86452056ea63f41ae484e87a124a5704861b92cb60f",
+    "4a970c6e7d7825247854cef113061da7a3e721896d3d249a37d6638dc45cbc94"
+  ],
+  "seconds": 0.395387,
+  "cpu_s": 0.349124,
+  "footprint_MiB": 13.063,
+  "maxrss_MiB": 24.141,
+  "verdict": "UNDECIDED",
+  "detail": "slab from 7 ps: x at 7 ps: iteration limit, face 1 slack -2.0961e+09 uV"
+}

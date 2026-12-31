@@ -1,0 +1,4 @@
+05_NAND4 bit 0 first: v T m3 m4 m5 m6 m8 m10 m12 m13 cx0 cx1 cx2 cy V0_x0 V0_x1 V0_x2 V0_y nodes x0 x1 x2 y device C 24/25 24/25 24/25 52/25
+08_NOR4 bit 0 first: v T m3 m4 m5 m6 m8 m10 m12 m13 cx0 cx1 cx2 cy V0_x0 V0_x1 V0_x2 V0_y nodes x0 x1 x2 y device C 48/25 48/25 48/25 44/25
+12_OAI22 bit 0 first: v T m4 m5 m7 m8 m10 m11 m12 m13 cx00 cx10 cy cz0 V0_x00 V0_x10 V0_y V0_z0 nodes x00 x10 y z0 device C 6/5 6/5 91/50 31/25
+19_TINV bit 0 first: v T m5 m6 m8 m9 cn0 cp0 cy V0_n0 V0_p0 V0_y nodes n0 p0 y device C 29/50 29/25 87/100

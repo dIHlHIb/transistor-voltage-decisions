@@ -1,0 +1,50 @@
+{
+  "tag": "27_FF_MASTER",
+  "start": "2026-12-31T08:22:57+00:00",
+  "binding": [
+    "9b5852c5d46fe0182bc57750ef4ac3e714f34416d61c227ebcf4b1988c6c4254",
+    "eef47988e9cc6f5cd78bf738fc4e95f99a7df93a7a77e625d99f8e1f1b101cc0"
+  ],
+  "nodes": 5,
+  "mos": 10,
+  "trials": [
+    [
+      "universal",
+      1,
+      "candidate short by 854.69 mV at 55"
+    ],
+    [
+      "universal",
+      2,
+      "candidate short by 854.05 mV at 55"
+    ],
+    [
+      "universal",
+      4,
+      "candidate short by 853.91 mV at 55"
+    ],
+    [
+      "universal",
+      8,
+      "candidate short by 854.33 mV at 55"
+    ],
+    [
+      "universal",
+      16,
+      "candidate short by 855.11 mV at 55"
+    ],
+    [
+      "stress-0",
+      8,
+      "probe 0 305.796 mV spare at 55 ps"
+    ]
+  ],
+  "method": "stress-0",
+  "depth": 8,
+  "seconds": 1.390785,
+  "cpu_s": 1.373695,
+  "footprint_MiB": 13.938,
+  "maxrss_MiB": 25.047,
+  "verdict": "REFUTED",
+  "detail": "probe 0 305.796 mV spare at 55 ps"
+}

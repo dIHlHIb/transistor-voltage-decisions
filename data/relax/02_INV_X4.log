@@ -1,0 +1,30 @@
+{
+  "tag": "02_INV_X4",
+  "start": "2026-12-31T08:22:48+00:00",
+  "binding": [
+    "6f3787ab54c1553a098768e1a80e7c639b5ae89d45cc6c477dc3a1e45c22c08f",
+    "4f464770cc2c157eb083f29fbb04e9669efcf8235970f2f20005bac2c56f888d"
+  ],
+  "nodes": 2,
+  "mos": 2,
+  "trials": [
+    [
+      "universal",
+      1,
+      "candidate short by 55.938 mV at 32"
+    ],
+    [
+      "universal",
+      2,
+      "probe 0 19.2492 mV spare at 32 ps"
+    ]
+  ],
+  "method": "universal",
+  "depth": 2,
+  "seconds": 0.064534,
+  "cpu_s": 0.061958,
+  "footprint_MiB": 13.141,
+  "maxrss_MiB": 24.25,
+  "verdict": "PROVED",
+  "detail": "probe 0 19.2492 mV spare at 32 ps"
+}

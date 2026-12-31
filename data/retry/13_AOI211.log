@@ -1,0 +1,31 @@
+{
+  "tag": "13_AOI211",
+  "start": "2026-12-31T08:13:37+00:00",
+  "nodes": 4,
+  "mos": 8,
+  "binding": [
+    "51a5e06b59afec55b4f889a503168a46d13be2b624187136dfdc70ecb45c38b7",
+    "5273baaf7926c83cd9bb5b0dd8e12af3895a0e1ef4fcb1cfb9f244d08f6b63c7"
+  ],
+  "trials": [
+    {
+      "method": "corner-1",
+      "detail": "m4 at 45 ps: bulk junction to x00 may be 361.6 mV forward, outside every law here",
+      "ok": false,
+      "seconds": 0.217195
+    },
+    {
+      "method": "adaptive",
+      "detail": "probe 0 71.4766 mV spare at 45 ps",
+      "ok": true,
+      "seconds": 0.913072
+    }
+  ],
+  "method": "adaptive",
+  "seconds": 1.131714,
+  "cpu_s": 1.094441,
+  "footprint_MiB": 13.188,
+  "maxrss_MiB": 24.266,
+  "verdict": "PROVED",
+  "detail": "probe 0 71.4766 mV spare at 45 ps"
+}

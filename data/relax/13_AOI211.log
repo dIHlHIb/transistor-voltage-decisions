@@ -1,0 +1,25 @@
+{
+  "tag": "13_AOI211",
+  "start": "2026-12-31T08:22:53+00:00",
+  "binding": [
+    "51a5e06b59afec55b4f889a503168a46d13be2b624187136dfdc70ecb45c38b7",
+    "5273baaf7926c83cd9bb5b0dd8e12af3895a0e1ef4fcb1cfb9f244d08f6b63c7"
+  ],
+  "nodes": 4,
+  "mos": 8,
+  "trials": [
+    [
+      "universal",
+      1,
+      "probe 0 179.19 mV spare at 0 ps"
+    ]
+  ],
+  "method": "universal",
+  "depth": 1,
+  "seconds": 0.122701,
+  "cpu_s": 0.122452,
+  "footprint_MiB": 13.172,
+  "maxrss_MiB": 24.281,
+  "verdict": "PROVED",
+  "detail": "probe 0 179.19 mV spare at 0 ps"
+}

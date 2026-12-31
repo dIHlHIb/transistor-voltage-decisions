@@ -1,0 +1,22 @@
+{
+  "tag": "05_NAND4",
+  "utc": "2026-12-31T09:12:18+00:00",
+  "mesh": 8,
+  "proposal": {
+    "seconds": 0.966937,
+    "cpu_s": 0.96437,
+    "footprint_MiB": 16.563,
+    "maxrss_MiB": 27.625
+  },
+  "check": {
+    "seconds": 4.292237,
+    "cpu_s": 4.287902,
+    "footprint_MiB": 21.563,
+    "maxrss_MiB": 32.625
+  },
+  "verdict": "PROVED",
+  "slack_V": "35804219/633000000",
+  "at_ps": "78",
+  "comparisons": 20461,
+  "bytes": 151262
+}

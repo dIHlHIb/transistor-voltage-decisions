@@ -1,0 +1,43 @@
+{
+  "tag": "18_MUXI2",
+  "start": "2026-12-31T08:13:39+00:00",
+  "nodes": 3,
+  "mos": 8,
+  "binding": [
+    "168bb872f3b4dc2e9c43cf0b5be50468791d3c15ec85f06f9ba77082cb999556",
+    "963d04f173d7406bdf1b6c712e4a48fa78244246ee9e11b8d545bfcc2b225202"
+  ],
+  "trials": [
+    {
+      "method": "corner-1",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.219427
+    },
+    {
+      "method": "adaptive",
+      "detail": "probe 0 ['y'] at 55 ps: -48.676928 mV slack",
+      "ok": false,
+      "seconds": 0.285605
+    },
+    {
+      "method": "half",
+      "detail": "probe 0 ['y'] at 55 ps: -14.538928 mV slack",
+      "ok": false,
+      "seconds": 0.54535
+    },
+    {
+      "method": "quarter",
+      "detail": "probe 0 0.870072 mV spare at 55 ps",
+      "ok": true,
+      "seconds": 1.136514
+    }
+  ],
+  "method": "quarter",
+  "seconds": 2.188539,
+  "cpu_s": 2.114046,
+  "footprint_MiB": 13.344,
+  "maxrss_MiB": 24.422,
+  "verdict": "PROVED",
+  "detail": "probe 0 0.870072 mV spare at 55 ps"
+}

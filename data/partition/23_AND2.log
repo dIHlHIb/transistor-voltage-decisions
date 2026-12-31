@@ -1,0 +1,127 @@
+{
+  "tag": "23_AND2",
+  "start": "2026-12-31T08:23:25+00:00",
+  "binding": [
+    "91f2cd886dc8e41dfad0e86452056ea63f41ae484e87a124a5704861b92cb60f",
+    "4a970c6e7d7825247854cef113061da7a3e721896d3d249a37d6638dc45cbc94"
+  ],
+  "mos": 6,
+  "nodes": 3,
+  "paths": [
+    {
+      "branches": "",
+      "last": "candidate short by 153.81 mV at 57"
+    },
+    {
+      "branches": "0",
+      "last": "candidate short by 86.117 mV at 57"
+    },
+    {
+      "branches": "00",
+      "last": "candidate short by 45.836 mV at 57"
+    },
+    {
+      "branches": "000",
+      "last": "candidate short by 32.653 mV at 57"
+    },
+    {
+      "branches": "0000",
+      "last": "candidate short by 16.328 mV at 57"
+    },
+    {
+      "branches": "00000",
+      "last": "candidate short by 4.6563 mV at 57"
+    },
+    {
+      "branches": "000000",
+      "last": "candidate short by 0.77034 mV at 57"
+    },
+    {
+      "branches": "0000000",
+      "last": "candidate short by 1.3143 mV at 57",
+      "factor": 16
+    },
+    {
+      "branches": "0000001",
+      "last": "candidate short by 0.48034 mV at 57",
+      "factor": 4
+    },
+    {
+      "branches": "000001",
+      "factor": 2
+    },
+    {
+      "branches": "00001",
+      "last": "candidate short by 6.0383 mV at 57",
+      "factor": 4
+    },
+    {
+      "branches": "0001",
+      "last": "candidate short by 5.1323 mV at 57"
+    },
+    {
+      "branches": "00010",
+      "last": "candidate short by 6.1953 mV at 57",
+      "factor": 8
+    },
+    {
+      "branches": "00011",
+      "factor": 2
+    },
+    {
+      "branches": "001",
+      "factor": 2
+    },
+    {
+      "branches": "01",
+      "last": "candidate short by 10.13 mV at 57",
+      "factor": 4
+    },
+    {
+      "branches": "1",
+      "last": "candidate short by 51.029 mV at 57"
+    },
+    {
+      "branches": "10",
+      "last": "candidate short by 19.484 mV at 57"
+    },
+    {
+      "branches": "100",
+      "last": "candidate short by 7.7573 mV at 57"
+    },
+    {
+      "branches": "1000",
+      "last": "candidate short by 7.1923 mV at 57",
+      "factor": 8
+    },
+    {
+      "branches": "1001",
+      "last": "candidate short by 21.75 mV at 57",
+      "factor": 4
+    },
+    {
+      "branches": "101",
+      "factor": 2
+    },
+    {
+      "branches": "11",
+      "factor": 2
+    }
+  ],
+  "order": [
+    "m6",
+    "T",
+    "@v",
+    "m6",
+    "T",
+    "@v",
+    "@v"
+  ],
+  "leaves": 12,
+  "seconds": 6.611058,
+  "cpu_s": 6.363652,
+  "footprint_MiB": 17.641,
+  "maxrss_MiB": 28.75,
+  "detail": "probe 0 1.20266 mV spare at 57 ps",
+  "verdict": "PROVED"
+}

@@ -1,0 +1,84 @@
+{
+  "tag": "19_TINV",
+  "start": "2026-12-31T08:27:12+00:00",
+  "binding": [
+    "8f70ea86ce692eadc5acb25904e8aef231798d2db6ce5ee98c9cd8dc401a4142",
+    "63fe1eef84bbe4f14f7334597ce81224ae667f64de021124032151d566764fa2"
+  ],
+  "mos": 4,
+  "nodes": 3,
+  "paths": [
+    {
+      "branches": "",
+      "last": "candidate short by 223.07 mV at 50"
+    },
+    {
+      "branches": "0",
+      "last": "candidate short by 165.97 mV at 50"
+    },
+    {
+      "branches": "00",
+      "last": "candidate short by 118.43 mV at 50"
+    },
+    {
+      "branches": "001",
+      "last": "candidate short by 104.09 mV at 50"
+    },
+    {
+      "branches": "0010",
+      "last": "candidate short by 104.04 mV at 50"
+    },
+    {
+      "branches": "00100",
+      "last": "candidate short by 83.616 mV at 50"
+    },
+    {
+      "branches": "001000",
+      "last": "candidate short by 60.365 mV at 50"
+    },
+    {
+      "branches": "0010001",
+      "last": "candidate short by 49.406 mV at 50"
+    },
+    {
+      "branches": "00100010",
+      "last": "candidate short by 49.399 mV at 50"
+    },
+    {
+      "branches": "001000100",
+      "last": "candidate short by 39.607 mV at 50"
+    },
+    {
+      "branches": "0010001000",
+      "last": "candidate short by 27.723 mV at 50"
+    },
+    {
+      "branches": "00100010001",
+      "last": "candidate short by 16.848 mV at 50"
+    },
+    {
+      "branches": "001000100010",
+      "last": "candidate short by 16.83 mV at 50"
+    }
+  ],
+  "order": [
+    "m5",
+    "T",
+    "m8",
+    "@v",
+    "m5",
+    "T",
+    "m8",
+    "@v",
+    "m5",
+    "T",
+    "m8",
+    "@v"
+  ],
+  "seconds": 0.992113,
+  "cpu_s": 0.990193,
+  "footprint_MiB": 13.563,
+  "maxrss_MiB": 24.656,
+  "detail": "candidate short by 16.83 mV at 50",
+  "verdict": "UNDECIDED"
+}

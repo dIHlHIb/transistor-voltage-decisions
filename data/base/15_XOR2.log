@@ -1,0 +1,16 @@
+{
+  "tag": "15_XOR2",
+  "start": "2026-12-31T08:08:02+00:00",
+  "nodes": 3,
+  "mos": 8,
+  "binding": [
+    "633555e5d36f6c82810a2a43487ab4fa1ab0811fcc6f57443e7af103c26b19ca",
+    "f70b815d9823522e6687728d2e3dfae87a728077b2791910bd46ff6d03ca2717"
+  ],
+  "seconds": 3.791535,
+  "cpu_s": 3.231169,
+  "footprint_MiB": 13.016,
+  "maxrss_MiB": 24.094,
+  "verdict": "REFUTED",
+  "detail": "probe 0 2.866 mV spare at 48 ps"
+}

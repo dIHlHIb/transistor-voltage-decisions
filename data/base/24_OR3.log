@@ -1,0 +1,16 @@
+{
+  "tag": "24_OR3",
+  "start": "2026-12-31T08:08:15+00:00",
+  "nodes": 4,
+  "mos": 8,
+  "binding": [
+    "a36365a2df6328a1d0bdd55180ff575f0d3d166f2ae8e5d42c5cc720956a7f93",
+    "6375c0ead7df6c24d2578d872ecb067a2760bdb587d0f85246ce7cebcd5e7ed7"
+  ],
+  "seconds": 0.408222,
+  "cpu_s": 0.380207,
+  "footprint_MiB": 12.969,
+  "maxrss_MiB": 24.031,
+  "verdict": "UNDECIDED",
+  "detail": "slab from 0 ps: x1 at 0 ps: iteration limit, face 4 slack -1.8868e+10 uV"
+}

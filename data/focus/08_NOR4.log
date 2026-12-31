@@ -1,0 +1,920 @@
+{
+  "tag": "08_NOR4",
+  "start": "2026-12-31T08:29:26+00:00",
+  "binding": [
+    "8f6cd11beb13bd279c748649cb3d23da405f822c56d6532c5b2a8007c4b26a2b",
+    "5328b9e97b04e5d83c163b82f64b37264428884aac9125de372cb6fd140fd86e"
+  ],
+  "mos": 8,
+  "nodes": 4,
+  "paths": [
+    {
+      "branches": "",
+      "last": "candidate short by 672.07 mV at 88"
+    },
+    {
+      "branches": "1",
+      "last": "candidate short by 508.78 mV at 88"
+    },
+    {
+      "branches": "10",
+      "last": "candidate short by 225.04 mV at 88"
+    },
+    {
+      "branches": "101",
+      "last": "candidate short by 177.97 mV at 88"
+    },
+    {
+      "branches": "1010",
+      "last": "candidate short by 177.98 mV at 88"
+    },
+    {
+      "branches": "10101",
+      "last": "candidate short by 160.33 mV at 88"
+    },
+    {
+      "branches": "101011",
+      "last": "candidate short by 100.08 mV at 88"
+    },
+    {
+      "branches": "1010110",
+      "last": "candidate short by 53.117 mV at 88"
+    },
+    {
+      "branches": "10101101",
+      "last": "candidate short by 42.201 mV at 88"
+    },
+    {
+      "branches": "101011010",
+      "last": "candidate short by 42.202 mV at 88"
+    },
+    {
+      "branches": "1010110101",
+      "last": "candidate short by 37.597 mV at 88"
+    },
+    {
+      "branches": "10101101011",
+      "last": "candidate short by 18.669 mV at 88"
+    },
+    {
+      "branches": "101011010110",
+      "last": "candidate short by 4.6539 mV at 88"
+    },
+    {
+      "branches": "1010110101101",
+      "last": "candidate short by 0.71595 mV at 88"
+    },
+    {
+      "branches": "10101101011010",
+      "last": "candidate short by 0.68095 mV at 88"
+    },
+    {
+      "branches": "101011010110101",
+      "last": "candidate short by 3.2969 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101011010110100",
+      "last": "candidate short by 1.7389 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "10101101011011",
+      "factor": 4
+    },
+    {
+      "branches": "1010110101100",
+      "last": "candidate short by 3.5119 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101011010111",
+      "last": "candidate short by 3.2829 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "10101101010",
+      "last": "candidate short by 15.605 mV at 88"
+    },
+    {
+      "branches": "101011010100",
+      "last": "candidate short by 2.1679 mV at 88"
+    },
+    {
+      "branches": "1010110101001",
+      "last": "candidate short by 2.7079 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "1010110101000",
+      "last": "candidate short by 1.1529 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101011010101",
+      "last": "candidate short by 1.0549 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "1010110100",
+      "last": "candidate short by 33.423 mV at 88"
+    },
+    {
+      "branches": "10101101001",
+      "last": "candidate short by 15.085 mV at 88"
+    },
+    {
+      "branches": "101011010010",
+      "last": "candidate short by 1.5039 mV at 88"
+    },
+    {
+      "branches": "1010110100101",
+      "last": "candidate short by 1.9469 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "1010110100100",
+      "last": "candidate short by 0.38395 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101011010011",
+      "last": "candidate short by 0.18295 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "10101101000",
+      "last": "candidate short by 12.092 mV at 88"
+    },
+    {
+      "branches": "101011010000",
+      "last": "candidate short by 3.4689 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101011010001",
+      "last": "candidate short by 9.2849 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101011011",
+      "last": "candidate short by 7.7319 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10101100",
+      "last": "candidate short by 37.64 mV at 88"
+    },
+    {
+      "branches": "101011000",
+      "last": "candidate short by 37.637 mV at 88"
+    },
+    {
+      "branches": "1010110001",
+      "last": "candidate short by 33.097 mV at 88"
+    },
+    {
+      "branches": "10101100011",
+      "last": "candidate short by 14.834 mV at 88"
+    },
+    {
+      "branches": "101011000110",
+      "last": "candidate short by 1.4169 mV at 88"
+    },
+    {
+      "branches": "1010110001101",
+      "last": "candidate short by 2.0159 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "1010110001100",
+      "last": "candidate short by 0.59395 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101011000111",
+      "last": "candidate short by 0.18895 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "10101100010",
+      "last": "candidate short by 11.854 mV at 88"
+    },
+    {
+      "branches": "101011000100",
+      "last": "candidate short by 3.4419 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101011000101",
+      "last": "candidate short by 9.3899 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "1010110000",
+      "last": "candidate short by 28.997 mV at 88"
+    },
+    {
+      "branches": "10101100001",
+      "last": "candidate short by 11.292 mV at 88"
+    },
+    {
+      "branches": "101011000010",
+      "last": "candidate short by 2.5859 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101011000011",
+      "last": "candidate short by 8.2089 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10101100000",
+      "last": "candidate short by 8.3879 mV at 88"
+    },
+    {
+      "branches": "101011000000",
+      "last": "candidate short by 0.25895 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101011000001",
+      "last": "candidate short by 6.1529 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101011001",
+      "last": "candidate short by 3.6929 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "1010111",
+      "last": "candidate short by 35.937 mV at 88"
+    },
+    {
+      "branches": "10101111",
+      "last": "candidate short by 26.296 mV at 88"
+    },
+    {
+      "branches": "101011110",
+      "last": "candidate short by 26.291 mV at 88"
+    },
+    {
+      "branches": "1010111101",
+      "last": "candidate short by 17.004 mV at 88"
+    },
+    {
+      "branches": "10101111011",
+      "last": "candidate short by 5.6209 mV at 88"
+    },
+    {
+      "branches": "101011110110",
+      "last": "candidate short by 9.0689 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101011110111",
+      "last": "candidate short by 3.7889 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10101111010",
+      "last": "candidate short by 3.0649 mV at 88"
+    },
+    {
+      "branches": "101011110100",
+      "last": "candidate short by 7.1179 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101011110101",
+      "last": "candidate short by 2.0019 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "1010111100",
+      "last": "candidate short by 13.425 mV at 88"
+    },
+    {
+      "branches": "10101111001",
+      "last": "candidate short by 2.3899 mV at 88"
+    },
+    {
+      "branches": "101011110010",
+      "last": "candidate short by 5.9129 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101011110011",
+      "last": "candidate short by 0.77295 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10101111000",
+      "last": "candidate short by 4.5269 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101011111",
+      "factor": 4
+    },
+    {
+      "branches": "10101110",
+      "last": "candidate short by 17.209 mV at 88"
+    },
+    {
+      "branches": "101011100",
+      "last": "candidate short by 17.14 mV at 88"
+    },
+    {
+      "branches": "1010111001",
+      "last": "candidate short by 13.177 mV at 88"
+    },
+    {
+      "branches": "10101110011",
+      "last": "candidate short by 2.2769 mV at 88"
+    },
+    {
+      "branches": "101011100110",
+      "last": "candidate short by 6.0499 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101011100111",
+      "last": "candidate short by 0.94695 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10101110010",
+      "last": "candidate short by 4.4849 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "1010111000",
+      "last": "candidate short by 9.6579 mV at 88"
+    },
+    {
+      "branches": "10101110001",
+      "last": "candidate short by 3.6309 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "10101110000",
+      "last": "candidate short by 1.2359 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101011101",
+      "factor": 4
+    },
+    {
+      "branches": "101010",
+      "last": "candidate short by 88.041 mV at 88"
+    },
+    {
+      "branches": "1010100",
+      "last": "candidate short by 45.347 mV at 88"
+    },
+    {
+      "branches": "10101001",
+      "last": "candidate short by 34.796 mV at 88"
+    },
+    {
+      "branches": "101010010",
+      "last": "candidate short by 34.794 mV at 88"
+    },
+    {
+      "branches": "1010100101",
+      "last": "candidate short by 30.343 mV at 88"
+    },
+    {
+      "branches": "10101001011",
+      "last": "candidate short by 12.798 mV at 88"
+    },
+    {
+      "branches": "101010010110",
+      "last": "candidate short by 4.4559 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101010010111",
+      "last": "candidate short by 10.6 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10101001010",
+      "last": "candidate short by 10.206 mV at 88"
+    },
+    {
+      "branches": "101010010100",
+      "last": "candidate short by 2.3859 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101010010101",
+      "last": "candidate short by 8.8109 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "1010100100",
+      "last": "candidate short by 26.331 mV at 88"
+    },
+    {
+      "branches": "10101001001",
+      "last": "candidate short by 9.3049 mV at 88"
+    },
+    {
+      "branches": "101010010010",
+      "last": "candidate short by 1.2729 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101010010011",
+      "last": "candidate short by 7.3619 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10101001000",
+      "last": "candidate short by 6.7679 mV at 88"
+    },
+    {
+      "branches": "101010010000",
+      "last": "candidate short by 10.873 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101010010001",
+      "last": "candidate short by 5.5949 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101010011",
+      "last": "candidate short by 1.9119 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10101000",
+      "last": "candidate short by 30.429 mV at 88"
+    },
+    {
+      "branches": "101010000",
+      "last": "candidate short by 30.43 mV at 88"
+    },
+    {
+      "branches": "1010100001",
+      "last": "candidate short by 26.045 mV at 88"
+    },
+    {
+      "branches": "10101000011",
+      "last": "candidate short by 9.1139 mV at 88"
+    },
+    {
+      "branches": "101010000110",
+      "last": "candidate short by 1.2539 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101010000111",
+      "last": "candidate short by 7.4729 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10101000010",
+      "last": "candidate short by 6.5659 mV at 88"
+    },
+    {
+      "branches": "101010000100",
+      "last": "candidate short by 10.953 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101010000101",
+      "last": "candidate short by 5.7239 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "1010100000",
+      "last": "candidate short by 16.827 mV at 88"
+    },
+    {
+      "branches": "10101000001",
+      "last": "candidate short by 5.6789 mV at 88"
+    },
+    {
+      "branches": "101010000010",
+      "last": "candidate short by 9.5179 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101010000011",
+      "last": "candidate short by 4.2719 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10101000000",
+      "last": "candidate short by 3.2189 mV at 88"
+    },
+    {
+      "branches": "101010000000",
+      "last": "candidate short by 7.6309 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101010000001",
+      "last": "candidate short by 2.5469 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101010001",
+      "factor": 4
+    },
+    {
+      "branches": "1010101",
+      "last": "candidate short by 29.44 mV at 88"
+    },
+    {
+      "branches": "10101011",
+      "last": "candidate short by 14.8 mV at 88"
+    },
+    {
+      "branches": "101010110",
+      "last": "candidate short by 14.706 mV at 88"
+    },
+    {
+      "branches": "1010101101",
+      "last": "candidate short by 10.807 mV at 88"
+    },
+    {
+      "branches": "10101011011",
+      "last": "candidate short by 0.71195 mV at 88"
+    },
+    {
+      "branches": "101010110110",
+      "last": "candidate short by 5.3329 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101010110111",
+      "last": "candidate short by 0.35795 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10101011010",
+      "last": "candidate short by 3.3749 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "1010101100",
+      "last": "candidate short by 7.3869 mV at 88"
+    },
+    {
+      "branches": "10101011001",
+      "last": "candidate short by 2.2619 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "10101011000",
+      "last": "candidate short by 0.16395 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101010111",
+      "factor": 4
+    },
+    {
+      "branches": "10101010",
+      "last": "candidate short by 11.098 mV at 88"
+    },
+    {
+      "branches": "101010100",
+      "last": "candidate short by 11.02 mV at 88"
+    },
+    {
+      "branches": "1010101001",
+      "last": "candidate short by 7.1799 mV at 88"
+    },
+    {
+      "branches": "10101010011",
+      "last": "candidate short by 2.2209 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "10101010010",
+      "last": "candidate short by 0.14795 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "1010101000",
+      "last": "candidate short by 3.8179 mV at 88"
+    },
+    {
+      "branches": "10101010001",
+      "last": "candidate short by 11.263 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10101010000",
+      "last": "candidate short by 9.3029 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101010101",
+      "factor": 4
+    },
+    {
+      "branches": "10100",
+      "last": "candidate short by 143.63 mV at 88"
+    },
+    {
+      "branches": "101001",
+      "last": "candidate short by 87.798 mV at 88"
+    },
+    {
+      "branches": "1010010",
+      "last": "candidate short by 44.047 mV at 88"
+    },
+    {
+      "branches": "10100101",
+      "last": "candidate short by 33.803 mV at 88"
+    },
+    {
+      "branches": "101001010",
+      "last": "candidate short by 33.795 mV at 88"
+    },
+    {
+      "branches": "1010010101",
+      "last": "candidate short by 29.598 mV at 88"
+    },
+    {
+      "branches": "10100101011",
+      "last": "candidate short by 11.763 mV at 88"
+    },
+    {
+      "branches": "101001010110",
+      "last": "candidate short by 2.8469 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101001010111",
+      "last": "candidate short by 8.3319 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10100101010",
+      "last": "candidate short by 8.8259 mV at 88"
+    },
+    {
+      "branches": "101001010100",
+      "last": "candidate short by 0.49195 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101001010101",
+      "last": "candidate short by 6.2649 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "1010010100",
+      "last": "candidate short by 26.055 mV at 88"
+    },
+    {
+      "branches": "10100101001",
+      "last": "candidate short by 8.7209 mV at 88"
+    },
+    {
+      "branches": "101001010010",
+      "last": "candidate short by 0.059947 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "101001010011",
+      "last": "candidate short by 5.5079 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10100101000",
+      "last": "candidate short by 5.8179 mV at 88"
+    },
+    {
+      "branches": "101001010000",
+      "last": "candidate short by 8.8179 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101001010001",
+      "last": "candidate short by 3.4729 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101001011",
+      "factor": 4
+    },
+    {
+      "branches": "10100100",
+      "last": "candidate short by 29.365 mV at 88"
+    },
+    {
+      "branches": "101001000",
+      "last": "candidate short by 29.369 mV at 88"
+    },
+    {
+      "branches": "1010010001",
+      "last": "candidate short by 25.226 mV at 88"
+    },
+    {
+      "branches": "10100100011",
+      "last": "candidate short by 8.0179 mV at 88"
+    },
+    {
+      "branches": "101001000110",
+      "last": "candidate short by 10.658 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101001000111",
+      "last": "candidate short by 5.1879 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10100100010",
+      "last": "candidate short by 5.1769 mV at 88"
+    },
+    {
+      "branches": "101001000100",
+      "last": "candidate short by 8.4469 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101001000101",
+      "last": "candidate short by 3.1679 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "1010010000",
+      "last": "candidate short by 16.846 mV at 88"
+    },
+    {
+      "branches": "10100100001",
+      "last": "candidate short by 5.0369 mV at 88"
+    },
+    {
+      "branches": "101001000010",
+      "last": "candidate short by 7.7359 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101001000011",
+      "last": "candidate short by 2.3959 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10100100000",
+      "last": "candidate short by 2.2109 mV at 88"
+    },
+    {
+      "branches": "101001000000",
+      "last": "candidate short by 5.5509 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101001000001",
+      "last": "candidate short by 0.40495 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101001001",
+      "factor": 4
+    },
+    {
+      "branches": "1010011",
+      "last": "candidate short by 27.852 mV at 88"
+    },
+    {
+      "branches": "10100111",
+      "last": "candidate short by 13.885 mV at 88"
+    },
+    {
+      "branches": "101001110",
+      "last": "candidate short by 13.811 mV at 88"
+    },
+    {
+      "branches": "1010011101",
+      "last": "candidate short by 10.117 mV at 88"
+    },
+    {
+      "branches": "10100111011",
+      "last": "candidate short by 3.8969 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "10100111010",
+      "last": "candidate short by 1.4839 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "1010011100",
+      "last": "candidate short by 7.0729 mV at 88"
+    },
+    {
+      "branches": "10100111001",
+      "last": "candidate short by 1.0379 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "10100111000",
+      "last": "candidate short by 10.553 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101001111",
+      "factor": 4
+    },
+    {
+      "branches": "10100110",
+      "last": "candidate short by 10.13 mV at 88"
+    },
+    {
+      "branches": "101001100",
+      "last": "candidate short by 10.051 mV at 88"
+    },
+    {
+      "branches": "1010011001",
+      "last": "candidate short by 6.4019 mV at 88"
+    },
+    {
+      "branches": "10100110011",
+      "last": "candidate short by 0.57895 mV at 88",
+      "factor": 16
+    },
+    {
+      "branches": "10100110010",
+      "last": "candidate short by 10.17 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "1010011000",
+      "last": "candidate short by 3.4119 mV at 88"
+    },
+    {
+      "branches": "10100110001",
+      "last": "candidate short by 9.4279 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "10100110000",
+      "last": "candidate short by 7.1869 mV at 88",
+      "factor": 8
+    },
+    {
+      "branches": "101001101",
+      "factor": 4
+    },
+    {
+      "branches": "101000",
+      "last": "candidate short by 76.31 mV at 88"
+    },
+    {
+      "branches": "1010000",
+      "last": "candidate short by 36.589 mV at 88"
+    },
+    {
+      "branches": "10100001",
+      "last": "candidate short by 26.704 mV at 88"
+    },
+    {
+      "branches": "101000010",
+      "last": "candidate short by 26.7 mV at 88"
+    },
+    {
+      "branches": "1010000101",
+      "last": "candidate short by 17.416 mV at 88"
+    },
+    {
+      "branches": "10100001011",
+      "last": "candidate short by 6.1309 mV at 88"
+    }
+  ],
+  "order": [
+    "m8",
+    "T",
+    "m10",
+    "@v",
+    "m12",
+    "m8",
+    "T",
+    "m10",
+    "@v",
+    "m12",
+    "m8",
+    "T",
+    "m10",
+    "@v",
+    "m12"
+  ],
+  "seconds": 50.296904,
+  "cpu_s": 48.348819,
+  "footprint_MiB": 52.469,
+  "maxrss_MiB": 63.547,
+  "detail": "candidate short by 6.1309 mV at 88",
+  "verdict": "UNDECIDED"
+}

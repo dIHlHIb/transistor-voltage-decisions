@@ -1,0 +1,55 @@
+{
+  "tag": "27_FF_MASTER",
+  "start": "2026-12-31T08:15:12+00:00",
+  "nodes": 5,
+  "mos": 10,
+  "binding": [
+    "9b5852c5d46fe0182bc57750ef4ac3e714f34416d61c227ebcf4b1988c6c4254",
+    "eef47988e9cc6f5cd78bf738fc4e95f99a7df93a7a77e625d99f8e1f1b101cc0"
+  ],
+  "trials": [
+    {
+      "method": "corner-1",
+      "detail": "m6 at 9 ps: bulk junction to n0 may be 689.4 mV forward, outside every law here",
+      "ok": false,
+      "seconds": 0.146264
+    },
+    {
+      "method": "adaptive",
+      "detail": "m9 at 23/2 ps: bulk junction to p0 may be 300 mV forward, outside every law here",
+      "ok": false,
+      "seconds": 1.065671
+    },
+    {
+      "method": "half",
+      "detail": "m9 at 45 ps: bulk junction to p0 may be 300.9 mV forward, outside every law here",
+      "ok": false,
+      "seconds": 1.472692
+    },
+    {
+      "method": "quarter",
+      "detail": "m14 at 91 ps: bulk junction to fb may be 300.8 mV forward, outside every law here",
+      "ok": false,
+      "seconds": 4.152263
+    },
+    {
+      "method": "eighth",
+      "detail": "probe 0 ['y'] at 55 ps: -853.48069 mV slack",
+      "ok": false,
+      "seconds": 7.843102
+    },
+    {
+      "method": "witness-corner",
+      "detail": "probe 0 212.823 mV spare at 55 ps",
+      "ok": true,
+      "seconds": 1.890216
+    }
+  ],
+  "method": "witness-corner",
+  "seconds": 16.572241,
+  "cpu_s": 13.113797,
+  "footprint_MiB": 14.625,
+  "maxrss_MiB": 25.703,
+  "verdict": "REFUTED",
+  "detail": "probe 0 212.823 mV spare at 55 ps"
+}

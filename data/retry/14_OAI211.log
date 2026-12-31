@@ -1,0 +1,31 @@
+{
+  "tag": "14_OAI211",
+  "start": "2026-12-31T08:13:38+00:00",
+  "nodes": 4,
+  "mos": 8,
+  "binding": [
+    "15b500e493775cd5778e32ba3b36429c984a7b7ec0d5e7d4dd63754d9c3833f8",
+    "b9676de2904c54506319b9c84e23b9b820e87706213d60cc4a6088c9125cb282"
+  ],
+  "trials": [
+    {
+      "method": "corner-1",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.291387
+    },
+    {
+      "method": "adaptive",
+      "detail": "probe 0 133.528 mV spare at 58 ps",
+      "ok": true,
+      "seconds": 0.521617
+    }
+  ],
+  "method": "adaptive",
+  "seconds": 0.81467,
+  "cpu_s": 0.798902,
+  "footprint_MiB": 13.282,
+  "maxrss_MiB": 24.359,
+  "verdict": "PROVED",
+  "detail": "probe 0 133.528 mV spare at 58 ps"
+}

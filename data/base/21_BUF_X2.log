@@ -1,0 +1,16 @@
+{
+  "tag": "21_BUF_X2",
+  "start": "2026-12-31T08:08:12+00:00",
+  "nodes": 2,
+  "mos": 4,
+  "binding": [
+    "d4f95b338212b98e1efde3f6c21696d75a3730e5f1d72302e77b303a4ea11008",
+    "eaf686f10d392ec2918315590a9be45ec8640ef3004d3a9e7606eff6908c3690"
+  ],
+  "seconds": 1.607362,
+  "cpu_s": 1.192911,
+  "footprint_MiB": 13.25,
+  "maxrss_MiB": 24.312,
+  "verdict": "UNDECIDED",
+  "detail": "probe 0 ['y'] at 55 ps: -40.834 mV slack"
+}

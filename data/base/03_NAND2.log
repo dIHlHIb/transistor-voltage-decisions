@@ -1,0 +1,16 @@
+{
+  "tag": "03_NAND2",
+  "start": "2026-12-31T08:07:47+00:00",
+  "nodes": 2,
+  "mos": 4,
+  "binding": [
+    "938c976ed5e99084aeabdd5610145ee7f4f1f6aeb373ea6f2340847ef2096a35",
+    "096163bcfe3305026d127ce1c7869e3fb1659e04ed5728382a3973b36035e1da"
+  ],
+  "seconds": 1.363881,
+  "cpu_s": 1.152312,
+  "footprint_MiB": 12.985,
+  "maxrss_MiB": 24.047,
+  "verdict": "REFUTED",
+  "detail": "probe 0 12.026 mV spare at 90 ps"
+}

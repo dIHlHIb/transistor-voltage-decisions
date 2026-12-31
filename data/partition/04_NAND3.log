@@ -1,0 +1,59 @@
+{
+  "tag": "04_NAND3",
+  "start": "2026-12-31T08:22:59+00:00",
+  "binding": [
+    "28443e17b696c612f6f6a97a4309a87adbaaec40212b43039a809f26c2d41861",
+    "a4aa5408039d6a9ec4a20960c15298edb73bb9c85f69b10e7043b68795339782"
+  ],
+  "mos": 6,
+  "nodes": 3,
+  "paths": [
+    {
+      "branches": "",
+      "last": "candidate short by 576.37 mV at 64"
+    },
+    {
+      "branches": "0",
+      "last": "candidate short by 366.71 mV at 64"
+    },
+    {
+      "branches": "00",
+      "last": "candidate short by 189.86 mV at 64"
+    },
+    {
+      "branches": "000",
+      "last": "candidate short by 129.66 mV at 64"
+    },
+    {
+      "branches": "0000",
+      "last": "candidate short by 78.661 mV at 64"
+    },
+    {
+      "branches": "00000",
+      "last": "candidate short by 39.767 mV at 64"
+    },
+    {
+      "branches": "000000",
+      "last": "candidate short by 23.17 mV at 64"
+    },
+    {
+      "branches": "0000000",
+      "last": "candidate short by 15.24 mV at 64"
+    }
+  ],
+  "order": [
+    "m7",
+    "T",
+    "@v",
+    "m7",
+    "T",
+    "@v",
+    "@v"
+  ],
+  "seconds": 2.247926,
+  "cpu_s": 2.21539,
+  "footprint_MiB": 13.563,
+  "maxrss_MiB": 24.672,
+  "detail": "candidate short by 15.24 mV at 64",
+  "verdict": "UNDECIDED"
+}

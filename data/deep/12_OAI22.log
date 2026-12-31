@@ -1,0 +1,84 @@
+{
+  "tag": "12_OAI22",
+  "start": "2026-12-31T08:27:10+00:00",
+  "binding": [
+    "7ca02ca4961fb63b9381435aaed9535bbbc7417e16b53f98c915b81b462d8763",
+    "d26775a96e70ae1a0eb4ff66acfaa23a91cde1e61915cadfa200c6b3124ff1e8"
+  ],
+  "mos": 8,
+  "nodes": 4,
+  "paths": [
+    {
+      "branches": "",
+      "last": "candidate short by 186.33 mV at 65"
+    },
+    {
+      "branches": "1",
+      "last": "candidate short by 141.02 mV at 65"
+    },
+    {
+      "branches": "10",
+      "last": "candidate short by 85.951 mV at 65"
+    },
+    {
+      "branches": "101",
+      "last": "candidate short by 62.831 mV at 65"
+    },
+    {
+      "branches": "1010",
+      "last": "candidate short by 62.797 mV at 65"
+    },
+    {
+      "branches": "10101",
+      "last": "candidate short by 48.401 mV at 65"
+    },
+    {
+      "branches": "101010",
+      "last": "candidate short by 31.228 mV at 65"
+    },
+    {
+      "branches": "1010101",
+      "last": "candidate short by 21.344 mV at 65"
+    },
+    {
+      "branches": "10101010",
+      "last": "candidate short by 21.348 mV at 65"
+    },
+    {
+      "branches": "101010101",
+      "last": "candidate short by 15.582 mV at 65"
+    },
+    {
+      "branches": "1010101010",
+      "last": "candidate short by 8.6487 mV at 65"
+    },
+    {
+      "branches": "10101010101",
+      "last": "candidate short by 5.5937 mV at 65"
+    },
+    {
+      "branches": "101010101010",
+      "last": "candidate short by 5.5887 mV at 65"
+    }
+  ],
+  "order": [
+    "m4",
+    "T",
+    "m7",
+    "@v",
+    "m4",
+    "T",
+    "m7",
+    "@v",
+    "m4",
+    "T",
+    "m7",
+    "@v"
+  ],
+  "seconds": 2.337487,
+  "cpu_s": 2.328524,
+  "footprint_MiB": 13.75,
+  "maxrss_MiB": 24.859,
+  "detail": "candidate short by 5.5887 mV at 65",
+  "verdict": "UNDECIDED"
+}

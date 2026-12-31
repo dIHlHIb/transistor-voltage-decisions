@@ -1,0 +1,16 @@
+{
+  "tag": "04_NAND3",
+  "start": "2026-12-31T08:07:49+00:00",
+  "nodes": 3,
+  "mos": 6,
+  "binding": [
+    "28443e17b696c612f6f6a97a4309a87adbaaec40212b43039a809f26c2d41861",
+    "a4aa5408039d6a9ec4a20960c15298edb73bb9c85f69b10e7043b68795339782"
+  ],
+  "seconds": 0.273345,
+  "cpu_s": 0.17281,
+  "footprint_MiB": 13.0,
+  "maxrss_MiB": 24.062,
+  "verdict": "UNDECIDED",
+  "detail": "slab from 0 ps: x0 at 0 ps: iteration limit, face 1 slack -3.3776e+11 uV"
+}

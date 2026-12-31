@@ -1,0 +1,16 @@
+{
+  "tag": "27_FF_MASTER",
+  "start": "2026-12-31T08:08:16+00:00",
+  "nodes": 5,
+  "mos": 10,
+  "binding": [
+    "9b5852c5d46fe0182bc57750ef4ac3e714f34416d61c227ebcf4b1988c6c4254",
+    "eef47988e9cc6f5cd78bf738fc4e95f99a7df93a7a77e625d99f8e1f1b101cc0"
+  ],
+  "seconds": 1.550009,
+  "cpu_s": 1.455657,
+  "footprint_MiB": 12.969,
+  "maxrss_MiB": 24.047,
+  "verdict": "UNDECIDED",
+  "detail": "slab from 8 ps: n0 at 8 ps: iteration limit, face 3 slack -1.0169e+10 uV"
+}

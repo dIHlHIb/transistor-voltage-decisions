@@ -1,0 +1,59 @@
+{
+  "tag": "20_TBUF",
+  "start": "2026-12-31T08:23:22+00:00",
+  "binding": [
+    "bfe51c8ed0981aedd939345f39cdd8c84265c2dc5da28ff527452cf27889db77",
+    "54460eb83ccc027a09edfe84c09ab4edf58edd78e90cbc30ea2f43978f278b18"
+  ],
+  "mos": 6,
+  "nodes": 4,
+  "paths": [
+    {
+      "branches": "",
+      "last": "candidate short by 156.54 mV at 58"
+    },
+    {
+      "branches": "0",
+      "last": "candidate short by 144.93 mV at 58"
+    },
+    {
+      "branches": "00",
+      "last": "candidate short by 100.16 mV at 58"
+    },
+    {
+      "branches": "000",
+      "last": "candidate short by 99.782 mV at 58"
+    },
+    {
+      "branches": "0000",
+      "last": "candidate short by 92.374 mV at 58"
+    },
+    {
+      "branches": "00000",
+      "last": "candidate short by 69.157 mV at 58"
+    },
+    {
+      "branches": "000000",
+      "last": "candidate short by 68.817 mV at 58"
+    },
+    {
+      "branches": "0000001",
+      "last": "candidate short by 33.084 mV at 58"
+    }
+  ],
+  "order": [
+    "m8",
+    "T",
+    "@v",
+    "m8",
+    "T",
+    "@v",
+    "m11"
+  ],
+  "seconds": 1.861623,
+  "cpu_s": 1.726456,
+  "footprint_MiB": 13.5,
+  "maxrss_MiB": 24.609,
+  "detail": "candidate short by 33.084 mV at 58",
+  "verdict": "UNDECIDED"
+}

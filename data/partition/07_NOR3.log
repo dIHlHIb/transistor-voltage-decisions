@@ -1,0 +1,59 @@
+{
+  "tag": "07_NOR3",
+  "start": "2026-12-31T08:23:04+00:00",
+  "binding": [
+    "cf135074304200b4a7d8697eeef2c6cec433f5dab6e6640f137d8fc7c22a3999",
+    "132936ddf80fa02fc5060a09ad601f09969571efa24d2bedbd4f56d4af60ce42"
+  ],
+  "mos": 6,
+  "nodes": 3,
+  "paths": [
+    {
+      "branches": "",
+      "last": "candidate short by 340.33 mV at 68"
+    },
+    {
+      "branches": "1",
+      "last": "candidate short by 170.08 mV at 68"
+    },
+    {
+      "branches": "10",
+      "last": "candidate short by 77.617 mV at 68"
+    },
+    {
+      "branches": "100",
+      "last": "candidate short by 77.375 mV at 68"
+    },
+    {
+      "branches": "1001",
+      "last": "candidate short by 44.842 mV at 68"
+    },
+    {
+      "branches": "10010",
+      "last": "candidate short by 19.511 mV at 68"
+    },
+    {
+      "branches": "100100",
+      "last": "candidate short by 19.349 mV at 68"
+    },
+    {
+      "branches": "1001000",
+      "last": "candidate short by 19.283 mV at 68"
+    }
+  ],
+  "order": [
+    "m7",
+    "T",
+    "@v",
+    "m7",
+    "T",
+    "@v",
+    "@v"
+  ],
+  "seconds": 2.151493,
+  "cpu_s": 1.892212,
+  "footprint_MiB": 13.75,
+  "maxrss_MiB": 24.859,
+  "detail": "candidate short by 19.283 mV at 68",
+  "verdict": "UNDECIDED"
+}

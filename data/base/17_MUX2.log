@@ -1,0 +1,16 @@
+{
+  "tag": "17_MUX2",
+  "start": "2026-12-31T08:08:06+00:00",
+  "nodes": 2,
+  "mos": 6,
+  "binding": [
+    "0360a01148c1ab24580d6b9570a244e60d48b9de0224813f360a6372f7a3973f",
+    "69a7b71e1f85e0dde8a4bc3eff29a277cd17cd1ba04ef29904a4c45853bcacb6"
+  ],
+  "seconds": 1.272168,
+  "cpu_s": 0.937284,
+  "footprint_MiB": 12.922,
+  "maxrss_MiB": 24.0,
+  "verdict": "REFUTED",
+  "detail": "probe 0 3.335 mV spare at 90 ps"
+}

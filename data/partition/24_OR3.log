@@ -1,0 +1,102 @@
+{
+  "tag": "24_OR3",
+  "start": "2026-12-31T08:23:31+00:00",
+  "binding": [
+    "a36365a2df6328a1d0bdd55180ff575f0d3d166f2ae8e5d42c5cc720956a7f93",
+    "6375c0ead7df6c24d2578d872ecb067a2760bdb587d0f85246ce7cebcd5e7ed7"
+  ],
+  "mos": 8,
+  "nodes": 4,
+  "paths": [
+    {
+      "branches": "",
+      "last": "candidate short by 719.32 mV at 72"
+    },
+    {
+      "branches": "1",
+      "last": "candidate short by 413.9 mV at 72"
+    },
+    {
+      "branches": "10",
+      "last": "candidate short by 116.33 mV at 72"
+    },
+    {
+      "branches": "100",
+      "last": "candidate short by 67.661 mV at 72"
+    },
+    {
+      "branches": "1001",
+      "last": "candidate short by 0.02034 mV at 72"
+    },
+    {
+      "branches": "10010",
+      "last": "candidate short by 41.493 mV at 72",
+      "factor": 4
+    },
+    {
+      "branches": "10011",
+      "factor": 2
+    },
+    {
+      "branches": "1000",
+      "last": "candidate short by 20.365 mV at 72",
+      "factor": 8
+    },
+    {
+      "branches": "101",
+      "factor": 2
+    },
+    {
+      "branches": "11",
+      "last": "candidate short by 2.4763 mV at 72",
+      "factor": 8
+    },
+    {
+      "branches": "0",
+      "last": "candidate short by 270.9 mV at 72"
+    },
+    {
+      "branches": "00",
+      "last": "candidate short by 49.352 mV at 72"
+    },
+    {
+      "branches": "000",
+      "last": "candidate short by 10.709 mV at 72"
+    },
+    {
+      "branches": "0001",
+      "last": "candidate short by 2.5653 mV at 72",
+      "factor": 8
+    },
+    {
+      "branches": "0000",
+      "last": "candidate short by 56.631 mV at 72",
+      "factor": 4
+    },
+    {
+      "branches": "001",
+      "factor": 2
+    },
+    {
+      "branches": "01",
+      "last": "candidate short by 35.843 mV at 72",
+      "factor": 4
+    }
+  ],
+  "order": [
+    "m7",
+    "T",
+    "@v",
+    "m7",
+    "T",
+    "@v",
+    "@v"
+  ],
+  "leaves": 9,
+  "seconds": 9.553715,
+  "cpu_s": 8.50294,
+  "footprint_MiB": 18.219,
+  "maxrss_MiB": 29.234,
+  "detail": "probe 0 10.4667 mV spare at 72 ps",
+  "verdict": "PROVED"
+}

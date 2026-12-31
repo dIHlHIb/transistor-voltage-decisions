@@ -1,0 +1,50 @@
+{
+  "tag": "09_AOI21",
+  "start": "2026-12-31T08:23:10+00:00",
+  "binding": [
+    "42883522c47729c77ee81ff83029135cf71721c502e8f9737e00400bcc29bfd6",
+    "131d0872d427d6d0e460e7b78a5ab93c86a23c3e1498f1715bc652da8781c38d"
+  ],
+  "mos": 6,
+  "nodes": 3,
+  "paths": [
+    {
+      "branches": "",
+      "last": "candidate short by 53.665 mV at 54"
+    },
+    {
+      "branches": "0",
+      "last": "candidate short by 10.539 mV at 54"
+    },
+    {
+      "branches": "00",
+      "last": "candidate short by 3.6061 mV at 54",
+      "factor": 4
+    },
+    {
+      "branches": "01",
+      "factor": 2
+    },
+    {
+      "branches": "1",
+      "last": "candidate short by 3.6901 mV at 54",
+      "factor": 4
+    }
+  ],
+  "order": [
+    "m4",
+    "T",
+    "@v",
+    "m4",
+    "T",
+    "@v",
+    "m8"
+  ],
+  "leaves": 3,
+  "seconds": 1.340126,
+  "cpu_s": 1.319691,
+  "footprint_MiB": 14.0,
+  "maxrss_MiB": 25.094,
+  "detail": "probe 0 8.97188 mV spare at 54 ps",
+  "verdict": "PROVED"
+}

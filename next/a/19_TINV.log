@@ -1,0 +1,22 @@
+{
+  "tag": "19_TINV",
+  "utc": "2026-12-31T09:12:17+00:00",
+  "mesh": 8,
+  "proposal": {
+    "seconds": 0.208486,
+    "cpu_s": 0.208187,
+    "footprint_MiB": 13.797,
+    "maxrss_MiB": 24.859
+  },
+  "check": {
+    "seconds": 1.073634,
+    "cpu_s": 1.070837,
+    "footprint_MiB": 16.375,
+    "maxrss_MiB": 27.438
+  },
+  "verdict": "PROVED",
+  "slack_V": "893939/512000000",
+  "at_ps": "50",
+  "comparisons": 8050,
+  "bytes": 59191
+}

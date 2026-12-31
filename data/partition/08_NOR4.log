@@ -1,0 +1,59 @@
+{
+  "tag": "08_NOR4",
+  "start": "2026-12-31T08:23:06+00:00",
+  "binding": [
+    "8f6cd11beb13bd279c748649cb3d23da405f822c56d6532c5b2a8007c4b26a2b",
+    "5328b9e97b04e5d83c163b82f64b37264428884aac9125de372cb6fd140fd86e"
+  ],
+  "mos": 8,
+  "nodes": 4,
+  "paths": [
+    {
+      "branches": "",
+      "last": "candidate short by 664.16 mV at 88"
+    },
+    {
+      "branches": "1",
+      "last": "candidate short by 498.44 mV at 88"
+    },
+    {
+      "branches": "10",
+      "last": "candidate short by 214.09 mV at 88"
+    },
+    {
+      "branches": "100",
+      "last": "candidate short by 213.89 mV at 88"
+    },
+    {
+      "branches": "1001",
+      "last": "candidate short by 137.79 mV at 88"
+    },
+    {
+      "branches": "10010",
+      "last": "candidate short by 81.174 mV at 88"
+    },
+    {
+      "branches": "100100",
+      "last": "candidate short by 81.088 mV at 88"
+    },
+    {
+      "branches": "1001000",
+      "last": "candidate short by 81.051 mV at 88"
+    }
+  ],
+  "order": [
+    "m8",
+    "T",
+    "@v",
+    "m8",
+    "T",
+    "@v",
+    "@v"
+  ],
+  "seconds": 4.042331,
+  "cpu_s": 3.175566,
+  "footprint_MiB": 13.688,
+  "maxrss_MiB": 24.797,
+  "detail": "candidate short by 81.051 mV at 88",
+  "verdict": "UNDECIDED"
+}

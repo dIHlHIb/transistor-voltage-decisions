@@ -1,0 +1,16 @@
+{
+  "tag": "30_BUS_HOLD",
+  "start": "2026-12-31T08:08:19+00:00",
+  "nodes": 2,
+  "mos": 4,
+  "binding": [
+    "444783eb5c9e5cc611889fde4ec90fbce34ab74863298df17085c299b294d578",
+    "b6d9e407bf7b3c08fce2ee8ef9b0c4bc60931a396fa888565f96defd1eabcc3c"
+  ],
+  "seconds": 0.021841,
+  "cpu_s": 0.019717,
+  "footprint_MiB": 13.125,
+  "maxrss_MiB": 24.188,
+  "verdict": "PROVED",
+  "detail": "probe 0 157.434 mV spare at 0 ps"
+}

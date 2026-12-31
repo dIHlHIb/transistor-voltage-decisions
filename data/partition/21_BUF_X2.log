@@ -1,0 +1,57 @@
+{
+  "tag": "21_BUF_X2",
+  "start": "2026-12-31T08:23:24+00:00",
+  "binding": [
+    "d4f95b338212b98e1efde3f6c21696d75a3730e5f1d72302e77b303a4ea11008",
+    "eaf686f10d392ec2918315590a9be45ec8640ef3004d3a9e7606eff6908c3690"
+  ],
+  "mos": 4,
+  "nodes": 2,
+  "paths": [
+    {
+      "branches": "",
+      "last": "candidate short by 4.517 mV at 55"
+    },
+    {
+      "branches": "0",
+      "last": "candidate short by 3.77 mV at 55"
+    },
+    {
+      "branches": "00",
+      "last": "candidate short by 2.521 mV at 55"
+    },
+    {
+      "branches": "000",
+      "last": "candidate short by 6.303 mV at 55",
+      "factor": 4
+    },
+    {
+      "branches": "001",
+      "factor": 2
+    },
+    {
+      "branches": "01",
+      "factor": 2
+    },
+    {
+      "branches": "1",
+      "factor": 2
+    }
+  ],
+  "order": [
+    "m3",
+    "T",
+    "@v",
+    "m3",
+    "T",
+    "@v",
+    "m4"
+  ],
+  "leaves": 4,
+  "seconds": 0.892242,
+  "cpu_s": 0.808543,
+  "footprint_MiB": 13.735,
+  "maxrss_MiB": 24.828,
+  "detail": "probe 0 1.993 mV spare at 55 ps",
+  "verdict": "PROVED"
+}

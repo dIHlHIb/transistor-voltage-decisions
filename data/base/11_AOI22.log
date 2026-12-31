@@ -1,0 +1,16 @@
+{
+  "tag": "11_AOI22",
+  "start": "2026-12-31T08:07:54+00:00",
+  "nodes": 4,
+  "mos": 8,
+  "binding": [
+    "0ed59a0798210dd11b2e821f7d5211349c12d258f4e3a7ff07e10aea1b1e285e",
+    "243b1d2d8ec377c5863155886fb27a892d3bdf3ea63497d65db84f720ab19c04"
+  ],
+  "seconds": 1.320105,
+  "cpu_s": 0.84399,
+  "footprint_MiB": 13.079,
+  "maxrss_MiB": 24.141,
+  "verdict": "UNDECIDED",
+  "detail": "slab from 7 ps: x10 at 7 ps: iteration limit, face 3 slack -7.8452e+10 uV"
+}

@@ -1,0 +1,43 @@
+{
+  "tag": "02_INV_X4",
+  "start": "2026-12-31T08:08:24+00:00",
+  "nodes": 2,
+  "mos": 2,
+  "binding": [
+    "6f3787ab54c1553a098768e1a80e7c639b5ae89d45cc6c477dc3a1e45c22c08f",
+    "4f464770cc2c157eb083f29fbb04e9669efcf8235970f2f20005bac2c56f888d"
+  ],
+  "trials": [
+    {
+      "method": "corner-1",
+      "detail": "no certified crossing at an original knot",
+      "ok": false,
+      "seconds": 0.213413
+    },
+    {
+      "method": "adaptive",
+      "detail": "probe 0 ['y'] at 32 ps: -109.86976 mV slack",
+      "ok": false,
+      "seconds": 0.432548
+    },
+    {
+      "method": "half",
+      "detail": "probe 0 ['y'] at 32 ps: -16.316759 mV slack",
+      "ok": false,
+      "seconds": 0.263929
+    },
+    {
+      "method": "quarter",
+      "detail": "probe 0 49.5412 mV spare at 32 ps",
+      "ok": true,
+      "seconds": 0.331302
+    }
+  ],
+  "method": "quarter",
+  "seconds": 1.242396,
+  "cpu_s": 1.155774,
+  "footprint_MiB": 13.282,
+  "maxrss_MiB": 24.375,
+  "verdict": "PROVED",
+  "detail": "probe 0 49.5412 mV spare at 32 ps"
+}

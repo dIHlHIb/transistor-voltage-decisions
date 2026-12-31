@@ -1,0 +1,63 @@
+{
+  "tag": "05_NAND4",
+  "start": "2026-12-31T08:22:48+00:00",
+  "binding": [
+    "ba010a338782491c65c98e453a81951626343bed43a7a2365210143aada90ed4",
+    "3a779dae880fedab22fd1cbf94ae22a890fd31c61a22ed88fc943818ece8f193"
+  ],
+  "nodes": 4,
+  "mos": 8,
+  "trials": [
+    [
+      "universal",
+      1,
+      "large level at 0"
+    ],
+    [
+      "universal",
+      2,
+      "large level at 0"
+    ],
+    [
+      "universal",
+      4,
+      "candidate short by 849.31 mV at 78"
+    ],
+    [
+      "universal",
+      8,
+      "candidate short by 838.75 mV at 78"
+    ],
+    [
+      "universal",
+      16,
+      "candidate short by 832.69 mV at 78"
+    ],
+    [
+      "stress-0",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-1",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-2",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-3",
+      8,
+      "point did not cross in enclosure"
+    ]
+  ],
+  "seconds": 0.851694,
+  "cpu_s": 0.806974,
+  "footprint_MiB": 13.579,
+  "maxrss_MiB": 24.688,
+  "verdict": "UNDECIDED",
+  "detail": "candidate short by 832.69 mV at 78"
+}

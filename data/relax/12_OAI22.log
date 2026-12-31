@@ -1,0 +1,63 @@
+{
+  "tag": "12_OAI22",
+  "start": "2026-12-31T08:22:53+00:00",
+  "binding": [
+    "7ca02ca4961fb63b9381435aaed9535bbbc7417e16b53f98c915b81b462d8763",
+    "d26775a96e70ae1a0eb4ff66acfaa23a91cde1e61915cadfa200c6b3124ff1e8"
+  ],
+  "nodes": 4,
+  "mos": 8,
+  "trials": [
+    [
+      "universal",
+      1,
+      "candidate short by 234.13 mV at 65"
+    ],
+    [
+      "universal",
+      2,
+      "candidate short by 209.4 mV at 65"
+    ],
+    [
+      "universal",
+      4,
+      "candidate short by 194.24 mV at 65"
+    ],
+    [
+      "universal",
+      8,
+      "candidate short by 186.33 mV at 65"
+    ],
+    [
+      "universal",
+      16,
+      "candidate short by 184.6 mV at 65"
+    ],
+    [
+      "stress-0",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-1",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-2",
+      8,
+      "point did not cross in enclosure"
+    ],
+    [
+      "stress-3",
+      8,
+      "point did not cross in enclosure"
+    ]
+  ],
+  "seconds": 0.711197,
+  "cpu_s": 0.708546,
+  "footprint_MiB": 13.782,
+  "maxrss_MiB": 24.891,
+  "verdict": "UNDECIDED",
+  "detail": "candidate short by 184.6 mV at 65"
+}

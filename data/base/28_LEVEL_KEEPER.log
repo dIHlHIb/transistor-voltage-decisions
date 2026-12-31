@@ -1,0 +1,16 @@
+{
+  "tag": "28_LEVEL_KEEPER",
+  "start": "2026-12-31T08:08:18+00:00",
+  "nodes": 2,
+  "mos": 4,
+  "binding": [
+    "d2dd75473475c7ae998cd5834fde5565ed0f47786010a0f012e958b8ed9d02c2",
+    "b171705d4d617547ccc6303269795f90f2b6e6e5edb5cf7fabbf24ea2f5a5c74"
+  ],
+  "seconds": 0.550822,
+  "cpu_s": 0.446879,
+  "footprint_MiB": 12.969,
+  "maxrss_MiB": 24.047,
+  "verdict": "REFUTED",
+  "detail": "probe 0 10.438 mV spare at 90 ps"
+}
